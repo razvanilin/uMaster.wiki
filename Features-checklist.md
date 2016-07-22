@@ -16,6 +16,7 @@ Feel free to [create issues](https://github.com/razvanilin/uMaster/issues) about
 - [x] Ability to change the status of the activities (active/innactive) - hide them from other apps and restrict the activity from being run
 - [ ] Ability to register new activities through the interface
 - [ ] Ability to submit new activities to the activity repository (see the web app section)
+- [ ] Ability to keep running the application in tray
 
 ### uMaster-API
 
